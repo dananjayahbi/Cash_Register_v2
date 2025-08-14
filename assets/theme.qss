@@ -1,0 +1,9 @@
+/* Dark theme */
+QWidget { background: #121212; color: #EEE; font-family: Segoe UI, Arial; font-size: 11pt; }
+QPushButton { background: #1E1E1E; border: 1px solid #333; padding: 6px 10px; border-radius: 6px; }
+QPushButton:hover { background: #2A2A2A; }
+QLineEdit, QComboBox, QSpinBox { background: #1B1B1B; border: 1px solid #333; border-radius: 4px; padding: 4px; }
+QTableWidget { gridline-color: #333; }
+QHeaderView::section { background: #1E1E1E; border: none; padding: 6px; }
+QTabBar::tab { background: #1E1E1E; padding: 8px 12px; margin-right: 4px; border-radius: 6px; }
+QTabBar::tab:selected { background: #2A2A2A; }
